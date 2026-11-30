@@ -1,0 +1,155 @@
+{
+  "NIFTY50_INDEX": {
+    "name": "Nifty 50 index",
+    "currency": "INR",
+    "region": "IN",
+    "source": "Tickertape index chart, month end close (price index, no dividends)",
+    "live": {
+      "yahoo": "^NSEI"
+    }
+  },
+  "MIDCAP150_INDEX": {
+    "name": "Nifty Midcap 150 index",
+    "currency": "INR",
+    "region": "IN",
+    "source": "Tickertape index chart, month end close (price index)",
+    "live": {
+      "yahoo": "NIFTYMIDCAP150.NS"
+    }
+  },
+  "SMALLCAP250_INDEX": {
+    "name": "Nifty Smallcap 250 index",
+    "currency": "INR",
+    "region": "IN",
+    "proxy": "SMALLCAP100_INDEX",
+    "source": "Tickertape index chart, month end close (price index)"
+  },
+  "SMALLCAP100_INDEX": {
+    "name": "Nifty Smallcap 100 index",
+    "currency": "INR",
+    "region": "IN",
+    "proxy": "MIDCAP150_INDEX",
+    "source": "Tickertape index chart, month end close (price index)"
+  },
+  "NIFTY50_FUND": {
+    "name": "Nifty 50 index fund",
+    "currency": "INR",
+    "region": "IN",
+    "proxy": "NIFTY50_INDEX",
+    "source": "UTI Nifty 50 Index Fund NAV (Tickertape)",
+    "live": {
+      "mfapi": "UTI Nifty 50 Index Fund"
+    }
+  },
+  "MIDCAP150_FUND": {
+    "name": "Nifty Midcap 150 index fund",
+    "currency": "INR",
+    "region": "IN",
+    "proxy": "MIDCAP150_INDEX",
+    "source": "Motilal Oswal Nifty Midcap 150 Index Fund NAV (Tickertape)",
+    "live": {
+      "mfapi": "Motilal Oswal Nifty Midcap 150 Index Fund"
+    }
+  },
+  "SMALLCAP250_FUND": {
+    "name": "Nifty Smallcap 250 index fund",
+    "currency": "INR",
+    "region": "IN",
+    "proxy": "SMALLCAP250_INDEX",
+    "source": "Nippon India Nifty Smallcap 250 Index Fund NAV (Tickertape)",
+    "live": {
+      "mfapi": "Nippon India Nifty Smallcap 250 Index Fund"
+    }
+  },
+  "GOLD_USD": {
+    "name": "Gold (USD per ounce)",
+    "currency": "USD",
+    "region": "IN",
+    "source": "datasets/gold-prices monthly series on GitHub",
+    "live": {
+      "yahoo": "GC=F"
+    }
+  },
+  "GOLD_ETF": {
+    "name": "Gold ETF",
+    "currency": "INR",
+    "region": "IN",
+    "proxy": "GOLD_USD",
+    "source": "ICICI Prudential Gold ETF price (Tickertape)",
+    "live": {
+      "yahoo": "GOLDIETF.NS"
+    }
+  },
+  "SILVER_USD": {
+    "name": "Silver (USD per ounce)",
+    "currency": "USD",
+    "region": "IN",
+    "source": "COMEX silver futures, monthly close (Yahoo Finance via Firecrawl)",
+    "live": {
+      "yahoo": "SI=F"
+    }
+  },
+  "SILVER_ETF": {
+    "name": "Silver ETF",
+    "currency": "INR",
+    "region": "IN",
+    "proxy": "SILVER_USD",
+    "source": "ICICI Prudential Silver ETF price (Tickertape)",
+    "live": {
+      "yahoo": "SILVERIETF.NS"
+    }
+  },
+  "SP500_TR": {
+    "name": "S&P 500 total return",
+    "currency": "USD",
+    "region": "US",
+    "source": "Shiller monthly S&P 500 data (datasets/s-and-p-500 on GitHub), monthly average price plus dividends"
+  },
+  "VOO": {
+    "name": "Vanguard S&P 500 ETF (VOO)",
+    "currency": "USD",
+    "region": "US",
+    "proxy": "SP500_TR",
+    "source": "Tickertape US chart, adjusted for splits and dividends",
+    "live": {
+      "yahoo": "VOO"
+    }
+  },
+  "NASDAQ100_INDEX": {
+    "name": "Nasdaq 100 index",
+    "currency": "USD",
+    "region": "US",
+    "source": "FRED series NASDAQ100, month end (price index)",
+    "live": {
+      "yahoo": "^NDX"
+    }
+  },
+  "QQQ": {
+    "name": "Invesco QQQ Trust (Nasdaq 100)",
+    "currency": "USD",
+    "region": "US",
+    "proxy": "NASDAQ100_INDEX",
+    "source": "Tickertape US chart, adjusted for splits and dividends",
+    "live": {
+      "yahoo": "QQQ"
+    }
+  },
+  "LIQUID_FUND": {
+    "name": "Liquid fund",
+    "currency": "INR",
+    "region": "IN",
+    "source": "Axis Liquid Fund NAV (Tickertape)",
+    "live": {
+      "mfapi": "Axis Liquid Fund"
+    }
+  },
+  "USDINR": {
+    "name": "Rupees per US dollar",
+    "currency": "INR",
+    "region": "IN",
+    "source": "US Federal Reserve H.10 via datasets/exchange-rates on GitHub",
+    "live": {
+      "yahoo": "INR=X"
+    }
+  }
+}

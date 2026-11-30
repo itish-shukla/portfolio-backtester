@@ -1,0 +1,58 @@
+{
+  "name": "Example SIP",
+  "as_of": "2026-11-30",
+  "note": "A made up example. Copy this file to private/portfolio.json and put in your own holdings.",
+  "holdings": [
+    {
+      "symbol": "NIFTY50_FUND",
+      "monthly": 15000
+    },
+    {
+      "symbol": "MIDCAP150_FUND",
+      "monthly": 10000
+    },
+    {
+      "symbol": "SMALLCAP250_FUND",
+      "monthly": 5000
+    },
+    {
+      "symbol": "GOLD_ETF",
+      "monthly": 5000
+    },
+    {
+      "symbol": "VOO",
+      "monthly": 10000
+    },
+    {
+      "symbol": "QQQ",
+      "monthly": 5000
+    }
+  ],
+  "data": [
+    "data/series.csv"
+  ],
+  "benchmarks": [
+    {
+      "name": "Nifty 50",
+      "symbol": "NIFTY50_FUND"
+    },
+    {
+      "name": "S&P 500",
+      "symbol": "VOO"
+    },
+    {
+      "name": "Nasdaq 100",
+      "symbol": "QQQ"
+    }
+  ],
+  "blend": {
+    "name": "Index blend",
+    "IN": "Nifty 50",
+    "US": "S&P 500"
+  },
+  "risk_free": "LIQUID_FUND",
+  "costs_bps": {
+    "US": 18,
+    "IN": 0
+  }
+}
